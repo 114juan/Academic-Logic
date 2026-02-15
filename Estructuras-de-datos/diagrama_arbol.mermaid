@@ -1,0 +1,27 @@
+graph TD
+    Start([INICIO - Evaluación de Microcrédito]) --> A{Puntaje de Crédito >= 650?}
+    
+    %% Rama de Puntaje Alto
+    A -->|SÍ - Puntaje Alto| B{Ingreso Anual >= 40K?}
+    B -->|SÍ| Aprobado1[✅ APROBADO<br/>Buen puntaje e ingreso]
+    B -->|NO - Ingreso Bajo| C{¿Tiene Empleo Actual?}
+    C -->|SÍ| Aprobado2[✅ APROBADO<br/>Empleo compensa ingreso]
+    C -->|NO| Rechazado1[❌ RECHAZADO<br/>Ingreso insuficiente sin empleo]
+    
+    %% Rama de Puntaje Bajo
+    A -->|NO - Puntaje Bajo| D{Ingreso Anual >= 70K?}
+    D -->|SÍ - Ingreso Alto| E{¿Tiene Empleo Actual?}
+    E -->|SÍ| Aprobado3[✅ APROBADO<br/>Alto ingreso con empleo]
+    E -->|NO| Rechazado2[❌ RECHAZADO<br/>Sin empleo, alto riesgo]
+    D -->|NO| Rechazado3[❌ RECHAZADO<br/>Puntaje e ingreso insuficientes]
+    
+    %% Estilos
+    classDef aprobadoStyle fill:#4CAF50,stroke:#2E7D32,stroke-width:3px,color:#fff
+    classDef rechazadoStyle fill:#f44336,stroke:#c62828,stroke-width:3px,color:#fff
+    classDef decisionStyle fill:#2196F3,stroke:#1565C0,stroke-width:2px,color:#fff
+    classDef startStyle fill:#9C27B0,stroke:#6A1B9A,stroke-width:3px,color:#fff
+    
+    class Aprobado1,Aprobado2,Aprobado3 aprobadoStyle
+    class Rechazado1,Rechazado2,Rechazado3 rechazadoStyle
+    class A,B,C,D,E decisionStyle
+    class Start startStyle
