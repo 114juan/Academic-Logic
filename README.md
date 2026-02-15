@@ -7,9 +7,9 @@ A comprehensive collection of academic projects, workshops, and challenges compl
 
 ## 📚 Contents
 
-- **Colab-Notebooks**: Data science explorations, FFT signal analysis, and Python-based modeling.
-- **Estructuras-de-datos**: Fundamental implementations of stacks, queues, trees, and graphs.
-- **Logic Fundamentals**: Exercises in computational logic, boolean algebra, and early programming paradigms.
+- **notebooks**: Data science explorations, FFT signal analysis, and Python-based modeling.
+- **src/structures**: Fundamental implementations of stacks, queues, trees, and graphs.
+- **src/logic**: Exercises in computational logic, boolean algebra, and early programming paradigms.
 - **University Workshops**: Comprehensive projects from semester evaluations.
 
 ## 🔍 Key Projects Included
